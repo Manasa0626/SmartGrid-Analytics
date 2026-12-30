@@ -1,0 +1,35 @@
+# Compiled class files
+target/
+*.class
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Hadoop logs / local dirs
+logs/
+*.log
+.system_generated/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Large raw datasets (raw archives/xlsx)
+data/raw/*.xlsx
+data/raw/*.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+data/processed/smartgrid_cleaned_data.csv
